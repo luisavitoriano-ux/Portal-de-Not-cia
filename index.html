@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Site Semântico</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- <header>: Cabeçalho principal do site -->
+    <header>
+        <h1>Livros de Fantasia</h1>
+        
+        <!-- <nav>: Bloco de links de navegação global -->
+        <nav>
+            <a href="#Livros novos">Livros Novos</a> | 
+            <a href="#Ganhando fama">Ganhando Fama</a> |
+            <a href="#Nacional">Nacionais</a> |
+            <a href="pages/sobre.html">Sobre</a> | 
+            <a href="pages/contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <!-- <main>: Conteúdo principal e exclusivo desta página -->
+    <main>
+
+        <!-- <section>: Agrupa conteúdos relacionados ao mesmo tema (Notícias) -->
+        <section id="Livros novos">
+            <h2>Novos mundos chegam às prateleiras: lançamentos de fantasia prometem conquistar leitores em 2026</h2>
+
+            <!-- <article>: Um conteúdo completo e independente (um post, uma notícia) -->
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>Temos novidades no site!</h3>
+                    <p>Publicado em: <time datetime="2026-05-21">21 de Maio de 2026</time></p>
+                </header>
+
+                <p>Dragões ancestrais, reinos submersos, magia proibida e heróis improváveis. O universo da fantasia ganha novos capítulos neste mês com uma série de lançamentos que já movimentam leitores e livrarias ao redor do mundo.Entre autores estreantes e nomes consagrados, <mark>os novos títulos prometem aventuras épicas,</mark>personagens marcantes e mundos detalhados dignos das maiores sagas do gênero.</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="img/livros_fantasia.webp" alt="fantasias famosas" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Livros de fantasia famosos.</figcaption>
+                </figure>
+
+                
+
+                <p>Todos os novos títulos conseguem conquistar todos os corações de quem lê.</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver os novos títulos</summary>
+                    <p>Trono de Vidro - Toda a coleção;</p>
+                    <p>Estilhaça-me - Toda a coleção</p>
+                    <p>Acotar - Toda a coloção</p>
+                    <p>Harry Potter - Toda a coleção em edição de luxo</p>
+                    <p>Toda semana lançamos novas histórias!</p>
+                </details>
+            </article>
+
+             <section id="Ganhando fama">
+            <h2>“O Reino das Cinzas” lidera expectativas</h2>
+
+            <!-- <article>: Um conteúdo completo e independente (um post, uma notícia) -->
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>O livro que está atraindo os leitores.</h3>
+                    <p>Publicado em: <time datetime="2026-04-28">28 de Abril de 2026</time></p>
+                </header>
+
+                <p>Um dos livros mais comentados do momento é O Reino das Cinzas, da escritora brasileira Helena Duarte. A obra acompanha Lyra, uma jovem capaz de <mark>controlar fogo através de antigas runas esquecidas.</mark>Quando o império onde vive entra em guerra contra criaturas vindas das montanhas negras, ela descobre que seu poder pode salvar — ou destruir — todo o continente.</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="img/tumblr_pgj53xntkq1qzulc1o1_1280.webp" alt="Reino de Cinzas" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Arte dos personagens do livro "O Reino de Cinzas"</figcaption>
+                </figure>
+
+                <p>Especialistas apontam o livro como um dos possíveis sucessores das grandes séries de fantasia moderna. Nas redes sociais, leitores elogiam principalmente a construção do universo e os conflitos políticos da narrativa.</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver os novos títulos</summary>
+                    <p>Mistborn</p>
+                    <p>Six of Crows</p>
+                    <p>A Sombra dos Deuses</p>
+                    <p>A Espada de Kaigen</p>
+                    <p>Toda semana lançamos novas histórias!</p>
+                </details>
+            </article>
+
+             <section id="Nacional">
+            <h2>Novos autores brasileiros aparecem com força</h2>
+
+            <!-- <article>: Um conteúdo completo e independente (um post, uma notícia) -->
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>Os livros nacionais estão ganhando força!</h3>
+                    <p>Publicado em: <time datetime="2026-03-19">19 de Março de 2026</time></p>
+                </header>
+
+                <p>Editoras nacionais também apostam em escritores brasileiros para renovar a fantasia contemporânea. Entre os lançamentos está <mark>Filhos da Lua Rubra, inspirado em lendas folclóricas sul-americanas.</mark>A história combina criaturas mitológicas, batalhas mágicas e elementos da cultura indígena em uma narrativa cheia de ação.</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="img/images.jpg" alt="Lua Rubra" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Capa do livro "Lua Rubra"</figcaption>
+                </figure>
+
+                <p>Editoras nacionais também apostam em escritores brasileiros para renovar a fantasia contemporânea. Entre os lançamentos está Filhos da Lua Rubra, inspirado em lendas folclóricas sul-americanas. A história combina criaturas mitológicas, batalhas mágicas e elementos da cultura indígena em uma narrativa cheia de ação.</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver os novos títulos</summary>
+                    <p>O Canto do Pássaro Selvagem</p>
+                    <p>A Espada de Kaigen</p>
+                    <p>Caminho dos Reis</p>
+                    <p>O Sonho de uma Apaixonada por Livros</p>
+                    <p>Toda semana lançamos novas histórias!</p>
+                </details>
+            </article>
+
+        </section>
+
+        <!-- <aside>: Conteúdo periférico, que complementa o principal (como uma barra lateral) -->
+        <aside>
+            <h3>Você sabia?</h3>
+            <p>Uma curiosidade sobre as fantasias nacionais é que muitos autores brasileiros usam lendas e criaturas do folclore brasileiro nas histórias, como curupira, boitatá e iara, criando mundos mágicos diferentes das fantasias tradicionais europeias cheias de castelos e dragões. Isso fez a fantasia brasileira ganhar mais destaque nos últimos anos.</p>
+        </aside>
+
+    </main>
+
+    <!-- <footer>: Rodapé com informações de copyright, autor ou contato -->
+    <footer>
+        <p>&copy; 2026 Diário da Tecnologia. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

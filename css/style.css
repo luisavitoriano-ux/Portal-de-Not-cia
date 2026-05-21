@@ -1,0 +1,9 @@
+ body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+        header, footer { background: #529f65; color: rgb(255, 255, 255); padding: 1rem; text-align: center; }
+        nav a { color: rgb(16, 65, 19); margin: 0 10px; text-decoration: none; }
+        main { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        article { margin-bottom: 40px; }
+        aside { background: #9ad495; padding: 15px; margin-top: 20px; border-left: 4px solid #c0abab; }
+        figure { text-align: center; background: #c5b867; padding: 10px; margin: 20px 0; }
+        figcaption { font-size: 0.9rem; color: #4b3e04; }
+        mark {background-color: #ccd2a2;}
